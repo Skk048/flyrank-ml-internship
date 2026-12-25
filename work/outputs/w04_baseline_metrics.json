@@ -1,0 +1,16 @@
+{
+  "snapshot": {
+    "n": 30000,
+    "queued": 4483,
+    "hits": 5,
+    "precision_at_10": 0.5,
+    "base_rate": 0.542067
+  },
+  "client_slice": {
+    "n": 4447,
+    "queued": 335,
+    "hits": 6,
+    "precision_at_10": 0.6,
+    "base_rate": 0.633236
+  }
+}
