@@ -1,0 +1,124 @@
+{
+  "seed": 42,
+  "sklearn": "1.8.0",
+  "target": "snapshot decline",
+  "week5": {
+    "Week 4 rule": {
+      "hits@10": 6.0,
+      "P@10": 0.6,
+      "P@50": 0.66,
+      "AP": 0.784434,
+      "eligible rate": 0.838806,
+      "all-page rate": 0.633236
+    },
+    "Logistic regression": {
+      "hits@10": 8.0,
+      "P@10": 0.8,
+      "P@50": 0.88,
+      "AP": 0.871354,
+      "eligible rate": 0.838806,
+      "all-page rate": 0.633236
+    }
+  },
+  "means": {
+    "Random pages": {
+      "n": 896.6,
+      "clients": 14.8,
+      "shared": 14.4,
+      "rate": 0.577301,
+      "rule10": 0.34,
+      "model10": 0.7,
+      "AP": 0.669614
+    },
+    "Grouped clients": {
+      "n": 896.6,
+      "clients": 3.8,
+      "shared": 0.0,
+      "rate": 0.600458,
+      "rule10": 0.52,
+      "model10": 0.76,
+      "AP": 0.689666
+    }
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "n": 1921,
+      "clients": 1,
+      "shared": 0,
+      "rate": 0.58303,
+      "rule10": 0.4,
+      "model10": 0.5,
+      "AP": 0.642026
+    },
+    {
+      "fold": 2,
+      "n": 1712,
+      "clients": 1,
+      "shared": 0,
+      "rate": 0.53972,
+      "rule10": 0.3,
+      "model10": 0.8,
+      "AP": 0.623675
+    },
+    {
+      "fold": 3,
+      "n": 320,
+      "clients": 1,
+      "shared": 0,
+      "rate": 0.8625,
+      "rule10": 0.7,
+      "model10": 0.8,
+      "AP": 0.87338
+    },
+    {
+      "fold": 4,
+      "n": 275,
+      "clients": 1,
+      "shared": 0,
+      "rate": 0.432727,
+      "rule10": 0.5,
+      "model10": 0.7,
+      "AP": 0.577342
+    },
+    {
+      "fold": 5,
+      "n": 255,
+      "clients": 15,
+      "shared": 0,
+      "rate": 0.584314,
+      "rule10": 0.7,
+      "model10": 1.0,
+      "AP": 0.731906
+    }
+  ],
+  "ablations": {
+    "Week 5": {
+      "n": 896.6,
+      "clients": 3.8,
+      "shared": 0.0,
+      "rate": 0.600458,
+      "rule10": 0.52,
+      "model10": 0.76,
+      "AP": 0.689666
+    },
+    "Without clicks": {
+      "n": 896.6,
+      "clients": 3.8,
+      "shared": 0.0,
+      "rate": 0.600458,
+      "rule10": 0.52,
+      "model10": 0.78,
+      "AP": 0.686369
+    },
+    "Prior counts only": {
+      "n": 896.6,
+      "clients": 3.8,
+      "shared": 0.0,
+      "rate": 0.600458,
+      "rule10": 0.52,
+      "model10": 0.66,
+      "AP": 0.663003
+    }
+  }
+}
