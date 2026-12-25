@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "sklearn": "1.8.0",
+  "training_candidates": 4148,
+  "comparison_pages": 4447,
+  "comparison_candidates": 335,
+  "target": "observed decline at export",
+  "metrics": {
+    "Week 4 rule": {
+      "hits@10": 6.0,
+      "P@10": 0.6,
+      "P@50": 0.66,
+      "AP": 0.784434,
+      "eligible rate": 0.838806,
+      "all-page rate": 0.633236
+    },
+    "Logistic regression": {
+      "hits@10": 8.0,
+      "P@10": 0.8,
+      "P@50": 0.88,
+      "AP": 0.871354,
+      "eligible rate": 0.838806,
+      "all-page rate": 0.633236
+    }
+  }
+}
